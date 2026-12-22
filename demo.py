@@ -1,6 +1,6 @@
 # print("hello")
 num=2
-# print("name-Elwin")
+ print("name-Elwin")
 # print("age-33")
 # print("course-AI-ML")
  
