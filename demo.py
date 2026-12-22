@@ -325,16 +325,30 @@
 
 ####!====palindrom numbers=====
 
-letter=(input("enter the character-"))
-if letter=="a":
-   print("vowvel")
-elif letter=="e":
-   print("vowvel")
-elif letter=="i":
-   print("vowvel")
-elif letter=="o":
-   print("vowvel")
-elif letter=="u":
-   print("vowvel")
+# letter=(input("enter the character-"))
+# if letter=="a":
+#    print("vowvel")
+# elif letter=="e":
+#    print("vowvel")
+# elif letter=="i":
+#    print("vowvel")
+# elif letter=="o":
+#    print("vowvel")
+# elif letter=="u":
+#    print("vowvel")
+# else:
+#    print("consonant")
+
+##!!!!======Number gussing game===without loop
+
+import random
+random.seed(45)
+num=random.randint(1,10)
+guess=int(input("guess a number between 1 to 10-"))
+if guess==num:
+   print("congratuation your guess is correct")
+elif guess<num:
+   print("your guess is to low")
 else:
-   print("consonant")
+   print("your guess is high")
+print("correct number is=",num)
