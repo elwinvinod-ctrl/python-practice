@@ -22,8 +22,9 @@
 
 # name="neenu"
 # print(name)
-
+#!============================================
 # !====OPERATORS======
+#!============================================
 
 # num1=5
 # num2=2
@@ -34,8 +35,9 @@
 # print("remainder=",num1%num2)
 # print("floor dividor",num1//num2)
 # print("exponent=",num1**num2)
-
+#!============================================
 ## !=======input functions===========
+#!============================================
 # num1= input("enter the  first number-")
 # print(num1)
 
@@ -48,8 +50,9 @@
 # print("remainder=",num1%num2) 
 # print("floor dividor=",num1//num2)
 # print("exponent=",num1**num2)
-
+#!============================================
 ###  !========DATATYPE=======
+#!============================================
 
 # print(type(True))
 # num1="sinu"
@@ -63,7 +66,9 @@
 # num1="neenu"
 # num2="chinnu"
 # print(num1-num2)
+#!============================================
 ###!=====boolean===(true=1,false=0)
+#!============================================
 # num1=True
 # num2=True
 # print(num1+num2)
@@ -79,8 +84,9 @@
 # print(num1-num2)
 
 
-
+#!============================================
 ####!====Relational Operators======(output is either true or false)
+#!============================================
 
 # num1=5
 # num2=3
@@ -97,8 +103,9 @@
 # print(num1>=num2)
 # print(num1<=num2)
 
-
+#!============================================
 ##!=======ASSIGNMENT OPERATORS========
+#!============================================
 
 
 # num=7
@@ -124,8 +131,9 @@
 # num=7
 # num**=3
 # print(num)
-
-#!=========assignment operator====
+#!============================================
+#!=========assignment operator====#
+#!============================================
 
 # a=3
 # b=7
@@ -137,9 +145,9 @@
 # print(num2)
 # print(num3)
 # print(num4)
-
+#!============================================
 #****=====LOGICAL OPERATORS======
-
+#!============================================
 # 
 # a=3
 # b=5
@@ -147,24 +155,24 @@
 # print(a>b and b>a)
 # print(a>b or b>a)
 # print(not(a>b))
-
+#!============================================
 #!=====MEMBERSHIP OPERATORS====
- 
+#!============================================ 
 # fruits=["apple","orange","mango"]
 # print("apple" in fruits)
 # print("grapes" in fruits)
 # print("mango" not in fruits)
 # print("guva" not in fruits)
 
-
+#!============================================
 ##*****=====IDENTITY OPERATORS=====
-
+#!============================================
 # a="apple"
 # print( a is "apple")
 # print(a is not "apple")
-
+#!============================================
 ###!========identity operator example============
-
+#!============================================
 # x=[3,4,6]
 # y=[2,5,7]
 # z=x
@@ -172,8 +180,9 @@
 # print(z is x) 
 # print(x is not y) 
 # print(z is  not y) 
-
+#!============================================
 ####!=======qus====
+#!============================================
 # r=int(input("enter the radius="))
 # area=3.14*r*r
 # print("Area of circle=",area)
@@ -183,30 +192,32 @@
 # num2=int(input("enter the 2st num="))
 # num1,num2=num2,num1
 # print(num1,num2)
-
+#!============================================
 ##!!!=====remainder======
+#!============================================
 
 # num1=int(input("enter the 1st num="))
 # num2=int(input("enter the 2nd num="))
 # R=num1%num2
 # print("Remainder=",R)
-
+#!============================================
 #!=======conditional statements(if/else)
+#!============================================
 # age=15
 # if age>=10:
 #     print("eligible")
-
+#!============================================
 ##*======even or odd====
-
+#!============================================
 # num=int(input("enter the number="))
 # if num%2==0:
 #    print("number is even")    
 # else:
 #     print("number is odd")
 
-
+#!============================================
 ##****====if-elif-else======
-
+#!============================================
 # mark=int(input("enter the mark="))
 # if mark>=90:
 #     print("gade Is A")
@@ -218,9 +229,9 @@
 #     print("grade is D")
 # else:
 #     print("not eligible")
-
+#!============================================
 ###!====find string read and check condition=====
-
+#!============================================
 # color=input("enter the color-")
 # if color=="green":
 #     print("car is allowed to go")
@@ -230,9 +241,9 @@
 #     print("car has to stop")
 # else:
 #     print("unrecognised signal")
-
+#!============================================
 #***==grade===qus
-
+#!============================================
 # grade=input("enter the grade=")
 # if grade=="A":
 #      print("OUT STANDING")
@@ -246,9 +257,9 @@
 #     print("SATISFACTORY")
 # else:
 #     print("unrecognised")
-
+#!============================================
 ##!!!!===NESTED CONDITION=====
-
+#!============================================
 # age=24
 # has_id=False
 # if age>=18:
@@ -258,35 +269,36 @@
 #       print("identity card required")
 # else:
 #    print("age requirment not met")
-   
+#!============================================   
 ##*====combining condition=======
 ###!++AND ===condition
+#!============================================
 # maths=70
 # science=45
 # if maths>=50 and science>=50:
 #     print("pass")
 # else:
 #     print("fail")
-
+#!============================================
 ##!!!OR ===CONDITION====
-
+#!============================================
 # maths=70
 # science=45
 # if maths>=50 or science>=50:
 #     print("pass")
 # else:
 #  print("fail")
-
+#!============================================
 ##!!=====not condition====
-
+#!============================================
 # is_raining=False
 # if not is_raining:
 #     print("go out side")
 # else:
 #     print("stay home")
-
+#!============================================
 ##****====positive negative numbers======
-
+#!============================================
 # num=int(input("enter the number-"))
 # if num>0:
 #     print("positive number")
@@ -294,9 +306,9 @@
 #     print("negative number")
 # else:
 #     print("zero")
-
+#!============================================
 ##!====Largest of three numbers====
-
+#!============================================
 # num1=int(input("enter the 1st number-"))
 # num2=int(input("enter the 2nd number-"))
 # num3=int(input("enter the 3rd number-"))
@@ -306,9 +318,9 @@
 #     print("grestest num-",num2)
 # else:
 #     print("greatest num-",num3)
-
+#!============================================
 ###!!!!=====salary withyear experience=====
-
+#!============================================
 # salary=int(input("enter your current salary-"))
 # experience=int(input("enter your current experience-"))
 # if experience>10:
@@ -322,9 +334,9 @@
 #     print("current salary=",salary+bonus)
 # else:
 #     print(salary)
-
-####!====palindrom numbers=====
-
+#!============================================
+####!====vowvel=====
+#!============================================
 # letter=(input("enter the character-"))
 # if letter=="a":
 #    print("vowvel")
@@ -338,9 +350,9 @@
 #    print("vowvel")
 # else:
 #    print("consonant")
-
+#!============================================
 ##!!!!======Number gussing game===without loop
-
+#!============================================
 import random
 random.seed(45)
 num=random.randint(1,10)
